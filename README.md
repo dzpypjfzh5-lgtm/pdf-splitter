@@ -31,4 +31,10 @@ Opening `index.html` directly from disk does not work, because the page has to f
 - `worker.js`: runs the engine and finds where to cut
 - `qpdf.js`, `qpdf.wasm`: [qpdf](https://github.com/qpdf/qpdf) compiled to WebAssembly, unmodified from [`@neslinesli93/qpdf-wasm`](https://www.npmjs.com/package/@neslinesli93/qpdf-wasm) 0.3.1
 
-Licences for the bundled qpdf files are in `licenses/`. The page also loads two fonts from Google Fonts.
+The page also loads two fonts from Google Fonts.
+
+## Licence
+
+The page, `worker.js` and this README are released under [CC0 1.0](LICENSE): reuse them for anything, with no attribution needed.
+
+CC0 does not cover `qpdf.js` and `qpdf.wasm`, which keep their own licences. Those are in `licenses/`; keep them with the files if you redistribute them.
